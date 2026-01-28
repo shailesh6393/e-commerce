@@ -1,0 +1,91 @@
+.main {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.cart-box {
+  border: 2px solid black;
+  width: 300px;
+  margin: auto;
+  padding: 10px;
+}
+
+.item-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.item-card {
+  border: 1px solid black;
+  padding: 10px;
+  width: 120px;
+}
+
+.custom-navbar {
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.nav-links .nav-link {
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links .nav-link.active,
+.nav-links .nav-link:hover {
+  color: #007bff;
+}
+
+.nav-links .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #007bff;
+  left: 0;
+  bottom: 0;
+  transition: width 0.3s;
+}
+
+.nav-links .nav-link:hover::after {
+  width: 100%;
+}
+
+.search-form input {
+  width: 200px;
+}
+
+@media (max-width: 768px) {
+  .search-form input {
+    width: 100px;
+  }
+
+  .nav-links {
+    flex-direction: column !important;
+    gap: 0.5rem;
+    align-items: start !important;
+  }
+}
+.carousel-item img{
+  height: 80vh;
+}
+.carousel-caption p{
+  color: white;
+}
+.carousel-caption h5{
+  color: white;
+}
+.navbar{
+  background-color:#dcdcdc;
+}
+.total{
+  height: 40px;
+  background-color: cadetblue;
+  font-size: 25px;
+  font-weight: 900;
+}
